@@ -84,8 +84,7 @@ function findCatOwnerAddress(catObject) {
 }
 
 //Problem 3C: 
-/*For this problem, you'll have to use the two functions below. 
-We want to be able to change whether the cat is litter trained or not, 
+/* We want to be able to change whether the cat is litter trained or not, 
 so we will attach a function to the cat object that will let us set it to
 either true or false. The final object will then be: 
 
@@ -114,13 +113,14 @@ const cat = {
 
 */
 
-function setLitterBoxTraining(catObject, boolean) { 
-    catObject.habits.training.litterBox = boolean;
-} 
-
 function addFieldToObject(catObject, functionToAppend) { 
-    //Here, find a way to create the field setLitterBoxTraining and set it to the function above
+    //Here, find a way to create the field setLitterBoxTraining and set it to the function passed as an argument (functionToAppend)
 }
+
+/*In the tests, I'll be passing the following function to the above as the functionToAppend argument*/
+function setLitterBoxTraining(catObject, boolean) {
+  catObject.habits.training.litterBox = boolean;
+} 
 
 //PROBLEM 3D: 
 /* Our cat has developed a new like! Let's add it to the likes array on the object:

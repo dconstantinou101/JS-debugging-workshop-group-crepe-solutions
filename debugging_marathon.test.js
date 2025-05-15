@@ -9,6 +9,11 @@ const {
   addNewCatLike,
 } = require("./debugging_marathon");
 
+
+// MOST TESTS ARE SKIPPED SO YOU DON'T GET AN OVERWHELMING AMOUNT OF OUTPUT AT FIRST. 
+// UNSKIP THEM WHEN YOU ARE TACKLING THE RELEVANT PROBLEM. SIMPLY DELETE THE "SKIP" AFTER describe OR test.
+
+
 describe("PROBLEM 1 tests", () => {
   test("if there is only one sheep in the array, it returns 1", () => {
     const sheepCount = countingSheep(["sheep"]);
@@ -26,7 +31,7 @@ describe("PROBLEM 1 tests", () => {
     });
 });
 
-describe("PROBLEM 2 tests", () => { 
+describe.skip("PROBLEM 2 tests", () => { 
   test("If a word doesn't have \"i\" in it, then it returns the word as it is ", () => {
       const string = removingIs("toothpaste");
         expect(string).toBe("toothpaste");
@@ -38,7 +43,7 @@ describe("PROBLEM 2 tests", () => {
     });
 });
 
-describe("PROBLEM 3 tests", () => {
+describe.skip("PROBLEM 3 tests", () => {
   const cat = {
     name: "Luna",
     age: 2,
@@ -59,21 +64,21 @@ describe("PROBLEM 3 tests", () => {
     },
   };
 
-  test('PROBLEM 3A - it should return the correct string', () => {
+  test.skip('PROBLEM 3A - it should return the correct string', () => {
     const string = findCatLikes(cat);
     expect(string).toBe(
       "Luna likes to play with sunbeams and string"
     );
   });
 
-  test("PROBLEM 3B - it should return the correct string", () => {
+  test.skip("PROBLEM 3B - it should return the correct string", () => {
     const string = findCatOwnerAddress(cat)
     expect(string).toBe(
       "Luna's owner is Tom and he lives in Purrtown"
     );
   });
 
-  test("PROBLEM 3C - it should add the extra field to the original object, and it should be set to the correct function", () => {
+  test.skip("PROBLEM 3C - it should add the extra field to the original object, and it should be set to the correct function", () => {
     addFieldToObject(cat, setLitterBoxTraining);
 
     expect(cat).toEqual({
@@ -100,14 +105,14 @@ describe("PROBLEM 3 tests", () => {
     });
   });
 
-  test("PROBLEM 3D - It should add the new like to the cat's like array", () => {
+  test.skip("PROBLEM 3D - It should add the new like to the cat's like array", () => {
     addNewCatLike(cat, "tinsel");
 
     expect(cat.habits.likes).toBe("tinsel");
   });
 });
 
-describe("PROBLEM 5 tests", () => {
+describe.skip("PROBLEM 5 tests", () => {
   test('If there is a "spy" in the array, it should be filtered out', () => {
     expect(filteringSpies(["spy", "Eddie", "John", "Steve", "Claire"])).toBe([
       "Eddie",
