@@ -32,12 +32,12 @@ describe("PROBLEM 1 tests", () => {
 });
 
 describe.skip("PROBLEM 2 tests", () => { 
-  test("If a word doesn't have \"i\" in it, then it returns the word as it is ", () => {
+  test.skip("If a word doesn't have \"i\" in it, then it returns the word as it is ", () => {
       const string = removingIs("toothpaste");
         expect(string).toBe("toothpaste");
     });
 
-  test('If a word has "i"s in it, then it returns the word without them', () => {
+  test.skip('If a word has "i"s in it, then it returns the word without them', () => {
       const string = removingIs("aluminium");
       expect(string).toBe("alumnum");
     });
@@ -81,40 +81,19 @@ describe.skip("PROBLEM 3 tests", () => {
   test.skip("PROBLEM 3C - it should add the extra field to the original object, and it should be set to the correct function", () => {
     addFieldToObject(cat, setLitterBoxTraining);
 
-    expect(cat).toEqual({
-      name: "Luna",
-      age: 2,
-      breed: "Bengal",
-      owner: {
-        name: "Tom",
-        contact: {
-          address: {
-            city: "Purrtown",
-          },
-        },
-      },
-      habits: {
-        likes: ["sunbeams", "string"],
-        training: {
-          litterBox: false,
-        },
-        setLitterBoxTraining: (catObject, boolean) => {
-          catObject.habits.training.litterBox = boolean;
-        }
-      },
+    expect(cat.habits.setLitterBoxTraining).toEqual(setLitterBoxTraining);
+  });
+
+    test.skip("PROBLEM 3D - It should add the new like to the cat's like array", () => {
+      addNewCatLike(cat, "tinsel");
+
+      expect(cat.habits.likes).toEqual(["sunbeams", "string", "tinsel"]);
     });
   });
 
-  test.skip("PROBLEM 3D - It should add the new like to the cat's like array", () => {
-    addNewCatLike(cat, "tinsel");
-
-    expect(cat.habits.likes).toBe("tinsel");
-  });
-});
-
 describe.skip("PROBLEM 5 tests", () => {
-  test('If there is a "spy" in the array, it should be filtered out', () => {
-    expect(filteringSpies(["spy", "Eddie", "John", "Steve", "Claire"])).toBe([
+  test.skip('If there is a "spy" in the array, it should be filtered out', () => {
+    expect(filteringSpies(["spy", "Eddie", "John", "Steve", "Claire"])).toEqual([
       "Eddie",
       "John",
       "Steve",
