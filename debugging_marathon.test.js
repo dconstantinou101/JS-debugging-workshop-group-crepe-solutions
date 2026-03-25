@@ -91,8 +91,8 @@ describe("PROBLEM 3 tests", () => {
     });
   });
 
-describe.skip("PROBLEM 5 tests", () => {
-  test.skip('If there is a "spy" in the array, it should be filtered out', () => {
+describe("PROBLEM 5 tests", () => {
+  test('If there is a "spy" in the array, it should be filtered out', () => {
     expect(filteringSpies(["spy", "Eddie", "John", "Steve", "Claire"])).toEqual([
       "Eddie",
       "John",

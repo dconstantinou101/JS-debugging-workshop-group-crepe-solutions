@@ -144,12 +144,13 @@ const filteringSpies = (guestsArray) => {
 
     const filteringCriteria = (element) => { 
         if (element === "spy") { 
-            return element;
+            return false;
         }
+        return true
     } 
 
-    guestsArray.filter(filteringCriteria);
-    return guestsArray; 
+    return guestsArray.filter(filteringCriteria);
+
 }
 
 
