@@ -130,7 +130,9 @@ The cat's likes should then be ["sunbeams", "string", "newLike"];
 */
 
 function addNewCatLike(catObject, newLike) { 
-    catObject.habits.likes = catObject.habits.likes.push(newLike);
+    //catObject.habits.likes = catObject.habits.likes.push(newLike);
+    catObject.habits.likes = catObject.habits.likes.concat(newLike)
+    
 }
 
 //PROBLEM 5:

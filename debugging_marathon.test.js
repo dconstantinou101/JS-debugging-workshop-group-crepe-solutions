@@ -84,7 +84,7 @@ describe("PROBLEM 3 tests", () => {
     expect(cat.habits.setLitterBoxTraining).toEqual(setLitterBoxTraining);
   });
 
-    test.skip("PROBLEM 3D - It should add the new like to the cat's like array", () => {
+    test("PROBLEM 3D - It should add the new like to the cat's like array", () => {
       addNewCatLike(cat, "tinsel");
 
       expect(cat.habits.likes).toEqual(["sunbeams", "string", "tinsel"]);
