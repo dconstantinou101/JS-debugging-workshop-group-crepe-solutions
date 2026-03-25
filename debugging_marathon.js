@@ -9,7 +9,7 @@ const countingSheep = (array) => {
 
     for (let i = 0; i < array.length; i++) {
       if (array[i] === "sheep") {
-        count + 1;
+        count ++;
       }
     }
 
