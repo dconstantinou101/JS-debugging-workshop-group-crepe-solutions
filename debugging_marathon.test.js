@@ -31,13 +31,13 @@ describe("PROBLEM 1 tests", () => {
     });
 });
 
-describe.skip("PROBLEM 2 tests", () => { 
-  test.skip("If a word doesn't have \"i\" in it, then it returns the word as it is ", () => {
+describe("PROBLEM 2 tests", () => { 
+  test("If a word doesn't have \"i\" in it, then it returns the word as it is ", () => {
       const string = removingIs("toothpaste");
         expect(string).toBe("toothpaste");
     });
 
-  test.skip('If a word has "i"s in it, then it returns the word without them', () => {
+  test('If a word has "i"s in it, then it returns the word without them', () => {
       const string = removingIs("aluminium");
       expect(string).toBe("alumnum");
     });

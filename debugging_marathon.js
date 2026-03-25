@@ -23,11 +23,11 @@ if there are any */
 /* For instance, "invisible" should return "nvsble" 2*/
 
 const removingIs = (string) => { 
-    const newString = "";
+    let newString = "";
 
-    for (let i = 1; i >= string.length; i++) { 
-        if (string[i] != "i" || string[i] != "I") { 
-            newString += string[i];
+    for (let i = 0; i < string.length; i++) { 
+        if (string[i] != "i" && string[i] != "I") { 
+          newString += string[i];
         } 
     }  
 
