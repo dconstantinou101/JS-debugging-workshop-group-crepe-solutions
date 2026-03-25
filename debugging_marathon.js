@@ -70,7 +70,7 @@ https://journey.makers.tech/pages/objects*/
 "Luna likes to play with sunbeams and string"
 */
 function findCatLikes(catObject) {
-    const catLikes = `${catObject.name} likes to play with ${catObject.habits}`;
+    const catLikes = `${catObject.name} likes to play with ${catObject.habits.likes[0]} and ${catObject.habits.likes[1]}`;
     return catLikes;
 }
 

@@ -43,7 +43,7 @@ describe("PROBLEM 2 tests", () => {
     });
 });
 
-describe.skip("PROBLEM 3 tests", () => {
+describe("PROBLEM 3 tests", () => {
   const cat = {
     name: "Luna",
     age: 2,
@@ -64,7 +64,7 @@ describe.skip("PROBLEM 3 tests", () => {
     },
   };
 
-  test.skip('PROBLEM 3A - it should return the correct string', () => {
+  test('PROBLEM 3A - it should return the correct string', () => {
     const string = findCatLikes(cat);
     expect(string).toBe(
       "Luna likes to play with sunbeams and string"
