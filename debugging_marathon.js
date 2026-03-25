@@ -79,7 +79,7 @@ function findCatLikes(catObject) {
 "Luna's owner is Tom and he lives in Purrtown"
 */
 function findCatOwnerAddress(catObject) {
-    const catOwnerAddress = `${catObject["name"]}'s owner is ${catObject[owner].name} and he lives in ${catObject[owner][contact]}`
+    const catOwnerAddress = `${catObject.name}'s owner is ${catObject.owner.name} and he lives in ${catObject.owner.contact.address.city}`
     return catOwnerAddress;
 }
 
@@ -113,11 +113,13 @@ const cat = {
 
 */
 
-function addFieldToObject(catObject, functionToAppend) { 
-    //Here, find a way to create the field setLitterBoxTraining and set it to the function passed as an argument (functionToAppend)
-}
+function addFieldToObject(catObject, functionToAppend) {
+  //Here, find a way to create the field setLitterBoxTraining and set it to the function passed as an argument (functionToAppend)
+    catObject.habits.setLitterBoxTraining = functionToAppend;
+    }
 
-/*In the tests, I'll be passing the following function to the above as the functionToAppend argument*/
+/*In the tests, I'll be passing the following function to the above as the functionToAppend
+argument*/
 function setLitterBoxTraining(catObject, boolean) {
   catObject.habits.training.litterBox = boolean;
 } 

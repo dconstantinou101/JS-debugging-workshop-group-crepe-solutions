@@ -71,14 +71,14 @@ describe("PROBLEM 3 tests", () => {
     );
   });
 
-  test.skip("PROBLEM 3B - it should return the correct string", () => {
+  test("PROBLEM 3B - it should return the correct string", () => {
     const string = findCatOwnerAddress(cat)
     expect(string).toBe(
       "Luna's owner is Tom and he lives in Purrtown"
     );
   });
 
-  test.skip("PROBLEM 3C - it should add the extra field to the original object, and it should be set to the correct function", () => {
+  test("PROBLEM 3C - it should add the extra field to the original object, and it should be set to the correct function", () => {
     addFieldToObject(cat, setLitterBoxTraining);
 
     expect(cat.habits.setLitterBoxTraining).toEqual(setLitterBoxTraining);
